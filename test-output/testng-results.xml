@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-19T23:47:31 IST" name="Suite" finished-at="2026-07-19T23:48:19 IST" duration-ms="47887">
+    <groups>
+    </groups>
+    <test started-at="2026-07-19T23:47:31 IST" name="Test" finished-at="2026-07-19T23:48:19 IST" duration-ms="47887">
+      <class name="swagtest.Logouttest">
+        <test-method is-config="true" signature="objertc(java.lang.reflect.Method)[pri:0, instance:swagtest.Logouttest@9d5509a]" started-at="2026-07-19T23:48:18 IST" name="objertc" finished-at="2026-07-19T23:48:18 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void swagtest.Logouttest.opn()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objertc -->
+        <test-method signature="opn()[pri:0, instance:swagtest.Logouttest@9d5509a]" started-at="2026-07-19T23:48:18 IST" name="opn" finished-at="2026-07-19T23:48:19 IST" duration-ms="1329" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- opn -->
+        <test-method is-config="true" signature="result(org.testng.ITestResult)[pri:0, instance:swagtest.Logouttest@9d5509a]" started-at="2026-07-19T23:48:19 IST" name="result" finished-at="2026-07-19T23:48:19 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=opn status=SUCCESS method=Logouttest.opn()[pri:0, instance:swagtest.Logouttest@9d5509a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- result -->
+      </class> <!-- swagtest.Logouttest -->
+      <class name="swagtest.Selecttest">
+        <test-method is-config="true" signature="objertc(java.lang.reflect.Method)[pri:0, instance:swagtest.Selecttest@5bda8e08]" started-at="2026-07-19T23:47:45 IST" name="objertc" finished-at="2026-07-19T23:47:45 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void swagtest.Selecttest.choosebaout() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objertc -->
+        <test-method signature="choosebaout()[pri:0, instance:swagtest.Selecttest@5bda8e08]" started-at="2026-07-19T23:47:45 IST" name="choosebaout" finished-at="2026-07-19T23:47:50 IST" duration-ms="5699" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- choosebaout -->
+        <test-method is-config="true" signature="result(org.testng.ITestResult)[pri:0, instance:swagtest.Selecttest@5bda8e08]" started-at="2026-07-19T23:47:50 IST" name="result" finished-at="2026-07-19T23:47:50 IST" duration-ms="8" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=choosebaout status=SUCCESS method=Selecttest.choosebaout()[pri:0, instance:swagtest.Selecttest@5bda8e08] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- result -->
+      </class> <!-- swagtest.Selecttest -->
+      <class name="swagtest.Dropdowntest">
+        <test-method is-config="true" signature="objertc(java.lang.reflect.Method)[pri:0, instance:swagtest.Dropdowntest@1e800aaa]" started-at="2026-07-19T23:47:50 IST" name="objertc" finished-at="2026-07-19T23:47:50 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void swagtest.Dropdowntest.opn() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objertc -->
+        <test-method signature="opn()[pri:0, instance:swagtest.Dropdowntest@1e800aaa]" started-at="2026-07-19T23:47:50 IST" name="opn" finished-at="2026-07-19T23:47:55 IST" duration-ms="4640" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- opn -->
+        <test-method is-config="true" signature="result(org.testng.ITestResult)[pri:0, instance:swagtest.Dropdowntest@1e800aaa]" started-at="2026-07-19T23:47:55 IST" name="result" finished-at="2026-07-19T23:47:55 IST" duration-ms="26" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=opn status=SUCCESS method=Dropdowntest.opn()[pri:0, instance:swagtest.Dropdowntest@1e800aaa] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- result -->
+      </class> <!-- swagtest.Dropdowntest -->
+      <class name="swagtest.Addanothercarttest">
+        <test-method is-config="true" signature="objertc(java.lang.reflect.Method)[pri:0, instance:swagtest.Addanothercarttest@6f03482]" started-at="2026-07-19T23:48:05 IST" name="objertc" finished-at="2026-07-19T23:48:05 IST" duration-ms="8" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void swagtest.Addanothercarttest.addpage() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objertc -->
+        <test-method signature="addpage()[pri:0, instance:swagtest.Addanothercarttest@6f03482]" started-at="2026-07-19T23:48:05 IST" name="addpage" finished-at="2026-07-19T23:48:18 IST" duration-ms="12888" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addpage -->
+        <test-method is-config="true" signature="result(org.testng.ITestResult)[pri:0, instance:swagtest.Addanothercarttest@6f03482]" started-at="2026-07-19T23:48:18 IST" name="result" finished-at="2026-07-19T23:48:18 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=addpage status=SUCCESS method=Addanothercarttest.addpage()[pri:0, instance:swagtest.Addanothercarttest@6f03482] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- result -->
+      </class> <!-- swagtest.Addanothercarttest -->
+      <class name="swagtest.Hometest">
+        <test-method is-config="true" signature="objertc(java.lang.reflect.Method)[pri:0, instance:swagtest.Hometest@3eb738bb]" started-at="2026-07-19T23:47:45 IST" name="objertc" finished-at="2026-07-19T23:47:45 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void swagtest.Hometest.opn()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objertc -->
+        <test-method signature="opn()[pri:0, instance:swagtest.Hometest@3eb738bb]" started-at="2026-07-19T23:47:45 IST" name="opn" finished-at="2026-07-19T23:47:45 IST" duration-ms="33" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- opn -->
+        <test-method is-config="true" signature="result(org.testng.ITestResult)[pri:0, instance:swagtest.Hometest@3eb738bb]" started-at="2026-07-19T23:47:45 IST" name="result" finished-at="2026-07-19T23:47:45 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=opn status=SUCCESS method=Hometest.opn()[pri:0, instance:swagtest.Hometest@3eb738bb] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- result -->
+      </class> <!-- swagtest.Hometest -->
+      <class name="swagtest.Addtocartest">
+        <test-method is-config="true" signature="objertc(java.lang.reflect.Method)[pri:0, instance:swagtest.Addtocartest@185a6e9]" started-at="2026-07-19T23:47:55 IST" name="objertc" finished-at="2026-07-19T23:47:55 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void swagtest.Addtocartest.addcart() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objertc -->
+        <test-method signature="addcart()[pri:0, instance:swagtest.Addtocartest@185a6e9]" started-at="2026-07-19T23:47:55 IST" name="addcart" finished-at="2026-07-19T23:48:05 IST" duration-ms="9837" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addcart -->
+        <test-method is-config="true" signature="result(org.testng.ITestResult)[pri:0, instance:swagtest.Addtocartest@185a6e9]" started-at="2026-07-19T23:48:05 IST" name="result" finished-at="2026-07-19T23:48:05 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=addcart status=SUCCESS method=Addtocartest.addcart()[pri:0, instance:swagtest.Addtocartest@185a6e9] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- result -->
+      </class> <!-- swagtest.Addtocartest -->
+      <class name="swagtest.Swaglogintest">
+        <test-method is-config="true" signature="reportSetup()[pri:0, instance:swagtest.Swaglogintest@6743e411]" started-at="2026-07-19T23:47:31 IST" name="reportSetup" finished-at="2026-07-19T23:47:31 IST" duration-ms="563" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- reportSetup -->
+        <test-method is-config="true" signature="open()[pri:0, instance:swagtest.Swaglogintest@6743e411]" started-at="2026-07-19T23:47:31 IST" name="open" finished-at="2026-07-19T23:47:38 IST" duration-ms="6954" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- open -->
+        <test-method is-config="true" signature="objertc(java.lang.reflect.Method)[pri:0, instance:swagtest.Swaglogintest@6743e411]" started-at="2026-07-19T23:47:39 IST" name="objertc" finished-at="2026-07-19T23:47:39 IST" duration-ms="391" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void swagtest.Swaglogintest.codeopen() throws java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objertc -->
+        <test-method signature="codeopen()[pri:0, instance:swagtest.Swaglogintest@6743e411]" started-at="2026-07-19T23:47:39 IST" name="codeopen" finished-at="2026-07-19T23:47:45 IST" duration-ms="5683" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- codeopen -->
+        <test-method is-config="true" signature="result(org.testng.ITestResult)[pri:0, instance:swagtest.Swaglogintest@6743e411]" started-at="2026-07-19T23:47:45 IST" name="result" finished-at="2026-07-19T23:47:45 IST" duration-ms="15" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=codeopen status=SUCCESS method=Swaglogintest.codeopen()[pri:0, instance:swagtest.Swaglogintest@6743e411] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- result -->
+        <test-method is-config="true" signature="finishReport()[pri:0, instance:swagtest.Swaglogintest@6743e411]" started-at="2026-07-19T23:48:19 IST" name="finishReport" finished-at="2026-07-19T23:48:22 IST" duration-ms="2305" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- finishReport -->
+      </class> <!-- swagtest.Swaglogintest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
